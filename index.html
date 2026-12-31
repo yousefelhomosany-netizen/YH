@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Hafez | Content Creator & Creative Marketer in Cairo</title>
+    <meta name="description" content="Youssef Hafez is a Cairo-based content creator and copywriter. 3+ years building brands across F&B, real estate, medical and agency work. Open to roles and freelance projects.">
+    <meta name="theme-color" content="#f2eee4">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Youssef Hafez | Content Creator & Creative Marketer">
+    <meta property="og:description" content="Brand storytelling, copywriting and social strategy. Based in Cairo, Egypt.">
+    <meta property="og:url" content="https://yousefelhomosany-netizen.github.io/YH/">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%23ff4d00'%3EYH%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Youssef Hafez",
+      "jobTitle": "Content Creator & Copywriter",
+      "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+      "email": "mailto:youssefhafez311@gmail.com",
+      "url": "https://yousefelhomosany-netizen.github.io/YH/",
+      "alumniOf": "Sadat Academy for Management Sciences"
+    }
+    </script>
+
+    <style>
+        :root {
+            --paper: #f2eee4;
+            --paper-2: #e9e4d6;
+            --ink: #111111;
+            --ink-soft: #55524a;
+            --accent: #ff4d00;
+            --accent-ink: #fff;
+            --line: rgba(17, 17, 17, 0.14);
+            --radius: 22px;
+            --ease: cubic-bezier(0.19, 1, 0.22, 1);
+            --display: 'Bricolage Grotesque', 'Arial Black', system-ui, sans-serif;
+            --mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+        body {
+            font-family: var(--display);
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        a { color: inherit; }
+        main { overflow-x: clip; }
+        ::selection { background: var(--accent); color: var(--accent-ink); }
+        :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+        .wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+        .mono { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+        .eyebrow { display: flex; align-items: center; gap: 12px; color: var(--ink-soft); margin-bottom: 36px; }
+        .eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--accent); }
+
+        /* HEADER */
+        header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: rgba(242, 238, 228, 0.86);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav { height: 72px; display: flex; align-items: center; justify-content: space-between; }
+        .logo { font-weight: 800; font-size: 1.35rem; letter-spacing: -0.04em; text-decoration: none; }
+        .logo i { font-style: normal; color: var(--accent); }
+        .nav-links { display: flex; align-items: center; gap: 34px; }
+        .nav-links a { text-decoration: none; position: relative; }
+        .nav-links a:not(.btn)::after { content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: var(--accent); transition: width 0.4s var(--ease); }
+        .nav-links a:not(.btn):hover::after { width: 100%; }
+        .menu-btn { display: none; background: none; border: 1.5px solid var(--ink); border-radius: 99px; padding: 9px 18px; font: inherit; cursor: pointer; color: var(--ink); }
+
+        .btn {
+            display: inline-flex; align-items: center; gap: 10px;
+            padding: 14px 26px; border-radius: 99px; text-decoration: none;
+            background: var(--ink); color: var(--paper); border: 1.5px solid var(--ink);
+            transition: transform 0.4s var(--ease), background 0.3s, color 0.3s;
+        }
+        .btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); transform: translateY(-3px); }
+        .btn.ghost { background: transparent; color: var(--ink); }
+        .btn.ghost:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+        .nav .btn { padding: 11px 20px; }
+
+        /* HERO */
+        .hero { padding: 170px 0 90px; position: relative; }
+        .status { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px; border: 1.5px solid var(--line); border-radius: 99px; background: var(--paper-2); margin-bottom: 38px; }
+        .dot { width: 9px; height: 9px; border-radius: 50%; background: #1faa59; box-shadow: 0 0 0 0 rgba(31,170,89,.6); animation: pulse 2s infinite; }
+        @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(31,170,89,0); } 100% { box-shadow: 0 0 0 0 rgba(31,170,89,0); } }
+        h1 { font-size: clamp(3.4rem, 15vw, 10.5rem); font-weight: 800; line-height: 0.86; letter-spacing: -0.055em; }
+        h1 .line { display: block; }
+        h1 em { font-style: normal; color: var(--accent); }
+        .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px; margin-top: 56px; align-items: end; }
+        .hero-lede { font-size: clamp(1.25rem, 2.2vw, 1.8rem); line-height: 1.3; letter-spacing: -0.02em; max-width: 560px; }
+        .hero-lede b { font-weight: 800; }
+        .hero-side { display: flex; flex-direction: column; gap: 26px; align-items: flex-start; }
+        .hero-side p { color: var(--ink-soft); max-width: 440px; }
+        .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+
+        /* MARQUEE */
+        .marquee { background: var(--ink); color: var(--paper); overflow: hidden; padding: 20px 0; transform: rotate(-1.2deg); margin: 20px -20px 0; }
+        .marquee-track { display: flex; width: max-content; animation: slide 32s linear infinite; }
+        .marquee span { font-size: clamp(1.2rem, 2.4vw, 2rem); font-weight: 800; letter-spacing: -0.03em; padding: 0 28px; white-space: nowrap; }
+        .marquee span::after { content: "✦"; color: var(--accent); margin-left: 56px; }
+        @keyframes slide { to { transform: translateX(-50%); } }
+
+        /* STATS */
+        .stats { padding: 110px 0 40px; }
+        .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1.5px solid var(--ink); }
+        .stat { padding: 34px 24px 30px 0; border-right: 1px solid var(--line); }
+        .stat + .stat { padding-left: 28px; }
+        .stat:last-child { border-right: none; }
+        .stat b { display: block; font-size: clamp(3rem, 6vw, 5.4rem); font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
+        .stat b sup { color: var(--accent); font-size: 0.55em; vertical-align: top; margin-left: 2px; }
+        .stat span { color: var(--ink-soft); display: block; margin-top: 12px; }
+
+        /* SECTIONS */
+        section { padding: 110px 0; }
+        .sec-head { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 56px; flex-wrap: wrap; }
+        h2 { font-size: clamp(2.4rem, 6vw, 5rem); font-weight: 800; letter-spacing: -0.045em; line-height: 0.95; max-width: 820px; }
+        h2 em { font-style: normal; color: var(--accent); }
+
+        /* WORK */
+        .work-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
+        .card {
+            grid-column: span 6; border-radius: var(--radius); padding: 38px;
+            min-height: 380px; display: flex; flex-direction: column; justify-content: space-between;
+            text-decoration: none; position: relative; overflow: hidden;
+            transition: transform 0.6s var(--ease);
+        }
+        .card:hover { transform: translateY(-8px) rotate(-0.4deg); }
+        .card.wide { grid-column: span 7; }
+        .card.narrow { grid-column: span 5; }
+        .c-orange { background: var(--accent); color: #fff; }
+        .c-ink { background: var(--ink); color: var(--paper); }
+        .c-sand { background: var(--paper-2); border: 1.5px solid var(--line); }
+        .c-lime { background: #d6f26b; color: var(--ink); }
+        .card .top { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+        .tag { padding: 7px 14px; border: 1.5px solid currentColor; border-radius: 99px; opacity: 0.85; }
+        .arrow { width: 54px; height: 54px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font-size: 1.4rem; transition: transform 0.5s var(--ease), background 0.3s, color 0.3s; flex: none; }
+        .card:hover .arrow { transform: rotate(45deg); background: currentColor; }
+        .card:hover .arrow span { color: var(--paper); mix-blend-mode: normal; }
+        .c-ink:hover .arrow span { color: var(--ink); }
+        .card h3 { font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 800; letter-spacing: -0.045em; line-height: 0.95; margin-bottom: 14px; }
+        .card p { max-width: 460px; opacity: 0.88; }
+        .card .num { position: absolute; right: 30px; bottom: 6px; font-size: 9rem; font-weight: 800; letter-spacing: -0.08em; opacity: 0.08; line-height: 1; pointer-events: none; }
+        .card > div { position: relative; z-index: 1; }
+        .card.static { cursor: default; }
+        .card.static:hover { transform: none; }
+
+        /* SERVICES */
+        #services { background: var(--ink); color: var(--paper); border-radius: 36px 36px 0 0; }
+        #services .eyebrow { color: #a8a496; }
+        .svc-list { border-top: 1px solid rgba(242,238,228,.2); }
+        .svc { display: grid; grid-template-columns: 90px 1.1fr 1.4fr; gap: 30px; padding: 36px 0; border-bottom: 1px solid rgba(242,238,228,.2); align-items: start; transition: padding 0.5s var(--ease); }
+        .svc:hover { padding-left: 18px; }
+        .svc .n { color: var(--accent); }
+        .svc h3 { font-size: clamp(1.6rem, 3vw, 2.5rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+        .svc p { color: #b9b5a7; }
+        .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+        .chips li { list-style: none; padding: 6px 13px; border: 1px solid rgba(242,238,228,.28); border-radius: 99px; font-size: 0.85rem; color: var(--paper); }
+
+        /* EXPERIENCE */
+        #experience { background: var(--ink); color: var(--paper); padding-top: 20px; }
+        #experience .eyebrow { color: #a8a496; }
+        .xp { display: grid; grid-template-columns: 200px 1fr auto; gap: 34px; padding: 38px 0; border-top: 1px solid rgba(242,238,228,.2); transition: background 0.4s; }
+        .xp:last-child { border-bottom: 1px solid rgba(242,238,228,.2); }
+        .xp-date { color: #a8a496; }
+        .xp-date .now { color: #1fd16f; display: block; margin-top: 8px; }
+        .xp h3 { font-size: clamp(1.4rem, 2.4vw, 2rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.1; margin-bottom: 12px; }
+        .xp p { color: #b9b5a7; max-width: 640px; }
+        .xp p b { color: var(--paper); font-weight: 600; }
+        .xp-co { font-size: clamp(1.3rem, 2.2vw, 1.9rem); font-weight: 800; letter-spacing: -0.04em; color: var(--accent); text-align: right; }
+        .xp-co small { display: block; color: #a8a496; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 400; margin-top: 6px; }
+
+        /* EDU / LEAD */
+        .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .panel { border: 1.5px solid var(--line); border-radius: var(--radius); padding: 40px; background: var(--paper-2); }
+        .panel h3 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; margin: 18px 0 12px; }
+        .panel p { color: var(--ink-soft); }
+
+        /* CONTACT */
+        #contact { text-align: center; padding: 130px 0 110px; background: var(--accent); color: #fff; }
+        #contact .eyebrow { justify-content: center; color: rgba(255,255,255,.85); }
+        #contact .eyebrow::before { background: #fff; }
+        .big-link { display: block; font-size: clamp(3.2rem, 13vw, 11rem); font-weight: 800; letter-spacing: -0.06em; line-height: 0.9; text-decoration: none; transition: transform 0.6s var(--ease); }
+        .big-link:hover { transform: scale(1.03) rotate(-1.5deg); }
+        .contact-lede { max-width: 520px; margin: 30px auto 46px; font-size: 1.2rem; opacity: 0.95; }
+        .contact-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+        #contact .btn { background: #111; border-color: #111; color: #fff; }
+        #contact .btn:hover { background: #fff; color: #111; border-color: #fff; }
+        #contact .btn.ghost { background: transparent; border-color: #fff; }
+        #contact .btn.ghost:hover { background: #fff; color: #111; }
+
+        footer { background: #111; color: #a8a496; padding: 28px 0; }
+        footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+        /* REVEAL */
+        .reveal { opacity: 0; transform: translateY(34px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+        .reveal.in { opacity: 1; transform: none; }
+
+        /* CURSOR (fine pointers only) */
+        #cursor { position: fixed; top: 0; left: 0; width: 14px; height: 14px; background: var(--accent); border-radius: 50%; pointer-events: none; z-index: 9999; mix-blend-mode: multiply; transition: width .3s var(--ease), height .3s var(--ease), margin .3s var(--ease); display: none; }
+        #cursor.big { width: 64px; height: 64px; margin: -25px 0 0 -25px; }
+        @media (hover: hover) and (pointer: fine) { #cursor { display: block; } }
+
+        @media (max-width: 960px) {
+            .wrap { padding: 0 22px; }
+            .menu-btn { display: block; }
+            .nav-links { position: absolute; top: 72px; left: 0; right: 0; background: var(--paper); flex-direction: column; align-items: flex-start; gap: 0; padding: 8px 22px 24px; border-bottom: 1px solid var(--line); display: none; }
+            .nav-links.open { display: flex; }
+            .nav-links a { padding: 16px 0; width: 100%; border-bottom: 1px solid var(--line); }
+            .nav-links .btn { margin-top: 18px; justify-content: center; border-bottom: 1.5px solid var(--ink); }
+            .hero { padding-top: 130px; }
+            .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+            .stat-grid { grid-template-columns: repeat(2, 1fr); }
+            .stat:nth-child(2) { border-right: none; }
+            .stat:nth-child(3) { padding-left: 0; border-top: 1px solid var(--line); }
+            .stat:nth-child(4) { border-top: 1px solid var(--line); }
+            .card, .card.wide, .card.narrow { grid-column: span 12; min-height: 300px; padding: 28px; }
+            .svc { grid-template-columns: 1fr; gap: 12px; }
+            .xp { grid-template-columns: 1fr; gap: 12px; }
+            .xp-co { text-align: left; order: -1; }
+            .two { grid-template-columns: 1fr; }
+            .panel { padding: 28px; }
+            section { padding: 80px 0; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+            .reveal { opacity: 1; transform: none; }
+            html { scroll-behavior: auto; }
+        }
+
+        .stat b span { display: inline; margin: 0; color: inherit; }
+
+        /* LANGUAGE TOGGLE */
+        .lang-btn { background: none; border: 1.5px solid var(--ink); border-radius: 99px; padding: 9px 16px; font-family: 'Cairo', var(--mono); font-size: .85rem; font-weight: 600; cursor: pointer; color: var(--ink); margin-inline-start: auto; margin-inline-end: 12px; }
+        .lang-btn:hover { background: var(--ink); color: var(--paper); }
+        .nav-links { margin-inline-start: 0; }
+        @media (min-width: 961px) { .lang-btn { order: 3; margin-inline: 24px 0; } .nav-links { margin-inline-start: auto; } .lang-btn { margin-inline-start: 24px; } }
+
+        /* ARABIC / RTL */
+        html[lang="ar"] { --display: 'Cairo', system-ui, sans-serif; --mono: 'Cairo', system-ui, sans-serif; }
+        html[lang="ar"] body * { letter-spacing: 0 !important; }
+        html[lang="ar"] .mono { font-size: .88rem; text-transform: none; }
+        html[lang="ar"] h1 { line-height: 1.2; }
+        html[lang="ar"] h2 { line-height: 1.3; }
+        html[lang="ar"] .card h3, html[lang="ar"] .svc h3, html[lang="ar"] .xp h3, html[lang="ar"] .panel h3 { line-height: 1.35; }
+        html[lang="ar"] .big-link { line-height: 1.3; }
+        html[lang="ar"] .logo, html[lang="ar"] .marquee, html[lang="ar"] a[href^="tel:"], html[lang="ar"] a.btn[href^="mailto:youssef"] { direction: ltr; }
+        html[lang="ar"] .card .num { right: auto; left: 30px; }
+        html[lang="ar"] .arrow { transform: scaleX(-1); }
+        html[lang="ar"] .card:hover .arrow { transform: scaleX(-1) rotate(45deg); }
+        html[lang="ar"] .stat { border-right: none; border-left: 1px solid var(--line); padding: 34px 0 30px 24px; }
+        html[lang="ar"] .stat + .stat { padding-right: 28px; }
+        html[lang="ar"] .stat:last-child { border-left: none; }
+        html[lang="ar"] .stat b { direction: ltr; text-align: right; }
+        html[lang="ar"] .xp-co { text-align: left; }
+        html[lang="ar"] .svc:hover { padding-left: 0; padding-right: 18px; }
+        @media (max-width: 960px) {
+            html[lang="ar"] .stat:nth-child(2) { border-left: none; }
+            html[lang="ar"] .stat:nth-child(3) { padding-right: 0; }
+            html[lang="ar"] .xp-co { text-align: right; }
+        }
+    </style>
+</head>
+<body>
+    <div id="cursor" aria-hidden="true"></div>
+
+    <header>
+        <div class="wrap nav">
+            <a href="#top" class="logo">Y<i>.</i>Hafez</a>
+            <button class="lang-btn" id="langBtn" type="button" lang="ar" aria-label="التبديل إلى العربية">عربي</button>
+            <button class="menu-btn mono" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+            <nav class="nav-links mono" id="navLinks" aria-label="Main">
+                <a href="#work">Work</a>
+                <a href="#services">What I do</a>
+                <a href="#experience">Experience</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn">Let's talk</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <div class="wrap">
+            <section class="hero" style="padding-bottom:70px;">
+                <div class="status mono"><span class="dot"></span> Open to roles &amp; freelance · Cairo, EG</div>
+                <h1>
+                    <span class="line">Youssef</span>
+                    <span class="line">Hafez<em>.</em></span>
+                </h1>
+                <div class="hero-grid">
+                    <p class="hero-lede">Content creator &amp; copywriter with <b>3+ years of marketing experience</b> in F&amp;B, real estate, medical and agency work.</p>
+                    <div class="hero-side">
+                        <p>I turn brands into characters people actually follow, blending storytelling, copywriting and creative direction with data, so the content looks good and performs.</p>
+                        <div class="cta-row">
+                            <a href="#work" class="btn mono">See my work ↓</a>
+                            <a href="mailto:youssefhafez311@gmail.com" class="btn ghost mono">Say hello</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Content Creation</span><span>Copywriting</span><span>Scriptwriting</span><span>Brand Strategy</span><span>Social Media</span><span>Creative Direction</span><span>AI-assisted Design</span>
+                <span>Content Creation</span><span>Copywriting</span><span>Scriptwriting</span><span>Brand Strategy</span><span>Social Media</span><span>Creative Direction</span><span>AI-assisted Design</span>
+            </div>
+        </div>
+
+        <div class="wrap">
+            <div class="stats">
+                <div class="stat-grid">
+                    <div class="stat reveal"><b><span data-count="3">3</span><sup>+</sup></b><span class="mono">Years in marketing</span></div>
+                    <div class="stat reveal"><b><span data-count="20">20</span><sup>+</sup></b><span class="mono">Brands worked with</span></div>
+                    <div class="stat reveal"><b><span data-count="8">8</span><sup>+</sup></b><span class="mono">Industries</span></div>
+                    <div class="stat reveal"><b><span data-count="1000">1000</span><sup>+</sup></b><span class="mono">Members led at VERSE</span></div>
+                </div>
+            </div>
+
+            <section id="work" style="padding-top:80px;">
+                <div class="sec-head reveal">
+                    <div>
+                        <div class="eyebrow mono">Selected work</div>
+                        <h2>Brands I've helped <em>find their voice.</em></h2>
+                    </div>
+                </div>
+                <div class="work-grid">
+                    <a class="card wide c-orange reveal" href="https://canva.link/skb89sd5uw87w56" target="_blank" rel="noopener">
+                        <div class="top"><span class="tag mono">Real estate</span><span class="arrow"><span>→</span></span></div>
+                        <div>
+                            <h3>6ixty Heliopolis</h3>
+                            <p>The "Main Character" of Sheraton. Real estate strategy and brand identity.</p>
+                        </div>
+                        <span class="num">01</span>
+                    </a>
+                    <a class="card narrow c-sand reveal" href="https://canva.link/m79fq3d2pm03b2v" target="_blank" rel="noopener">
+                        <div class="top"><span class="tag mono">F&amp;B</span><span class="arrow"><span>→</span></span></div>
+                        <div>
+                            <h3>Waffle Maker</h3>
+                            <p>The art of the crepe. F&amp;B brand management.</p>
+                        </div>
+                        <span class="num">02</span>
+                    </a>
+                    <a class="card narrow c-lime reveal" href="https://linktr.ee/VerseSams" target="_blank" rel="noopener">
+                        <div class="top"><span class="tag mono">Community</span><span class="arrow"><span>→</span></span></div>
+                        <div>
+                            <h3>VERSE Club</h3>
+                            <p>Student community leadership. 2k+ followers built from zero.</p>
+                        </div>
+                        <span class="num">03</span>
+                    </a>
+                    <a class="card wide c-ink reveal" href="https://canva.link/5fjyst0o3xcmnnk" target="_blank" rel="noopener">
+                        <div class="top"><span class="tag mono">Agency</span><span class="arrow"><span>→</span></span></div>
+                        <div>
+                            <h3>CreDeve Agency</h3>
+                            <p>Integrated content strategy that drove 30% engagement growth.</p>
+                        </div>
+                        <span class="num">04</span>
+                    </a>
+                    <a class="card c-orange reveal" style="grid-column: span 12; min-height: 260px;" href="https://linktr.ee/hafez81" target="_blank" rel="noopener">
+                        <div class="top"><span class="tag mono">More</span><span class="arrow"><span>→</span></span></div>
+                        <div>
+                            <h3>Everything else</h3>
+                            <p>Campaigns and side projects live on my Linktree.</p>
+                        </div>
+                        <span class="num">+</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <section id="services">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div>
+                        <div class="eyebrow mono">What I do</div>
+                        <h2>Ideas, words and visuals, <em>one brain.</em></h2>
+                    </div>
+                </div>
+                <div class="svc-list">
+                    <div class="svc reveal">
+                        <span class="n mono">01</span>
+                        <h3>Content &amp; Copy</h3>
+                        <div>
+                            <p>Scripts, captions and brand stories written for how people actually scroll, in Arabic and English.</p>
+                            <ul class="chips"><li>Scriptwriting</li><li>Copywriting</li><li>Brand storytelling</li><li>Gen Z tone</li></ul>
+                        </div>
+                    </div>
+                    <div class="svc reveal">
+                        <span class="n mono">02</span>
+                        <h3>Social Strategy</h3>
+                        <div>
+                            <p>Monthly content plans, pillars and series, tracked with Meta Insights so every post has a reason.</p>
+                            <ul class="chips"><li>Content calendars</li><li>Campaign management</li><li>Meta Insights &amp; SEO</li><li>Performance tracking</li></ul>
+                        </div>
+                    </div>
+                    <div class="svc reveal">
+                        <span class="n mono">03</span>
+                        <h3>Creative Direction</h3>
+                        <div>
+                            <p>From concept and storyboard to execution: creative work with a point of view.</p>
+                            <ul class="chips"><li>Creative direction</li><li>Storyboarding</li><li>Editing</li><li>Short-form aesthetics</li></ul>
+                        </div>
+                    </div>
+                    <div class="svc reveal">
+                        <span class="n mono">04</span>
+                        <h3>Brand &amp; Ops</h3>
+                        <div>
+                            <p>Research, positioning and the coordination that keeps teams and clients moving.</p>
+                            <ul class="chips"><li>Market research</li><li>Account management</li><li>Team coordination</li><li>AI tools &amp; design</li></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div>
+                        <div class="eyebrow mono">Experience</div>
+                        <h2>Where I've <em>worked.</em></h2>
+                    </div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Oct 2026 – Present<span class="now">● Current</span></div>
+                    <div>
+                        <h3>Creative Content Creator</h3>
+                        <p>Owning content ideation, strategy and copywriting for the agency and its clients, from monthly content plans to the final copy. Client work includes <b>Danone</b>, <b>Banque du Caire</b> and <b>Montazah Group</b>.</p>
+                    </div>
+                    <div class="xp-co">AD VALUE<small>Full-time</small></div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Dec 2025 – Jul 2026</div>
+                    <div>
+                        <h3>Content Creator / Copywriter</h3>
+                        <p>Planned and executed integrated campaigns across F&amp;B, real estate and medical brands, including <b>6ixty Heliopolis</b>, <b>Waffle Maker</b>, <b>Charlys Hot Stone Steak</b> and <b>United Medical Center</b>.</p>
+                    </div>
+                    <div class="xp-co">Incomercial<small>Full-time</small></div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Founded at 19</div>
+                    <div>
+                        <h3>Founder &amp; Board of Director (Ex-President)</h3>
+                        <p>Founded VERSE SAMS and led it as President, now serving on the Board of Directors. Led 10 departments and <b>1000+ members</b>, grew the online presence to <b>2,000+ followers</b>, and reached the final phase of Egypt's largest student activity competition.</p>
+                    </div>
+                    <div class="xp-co">VERSE SAMS<small>Student club</small></div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Feb 2024 – Aug 2026</div>
+                    <div>
+                        <h3>Content Creator</h3>
+                        <p>Led content strategy and campaign execution, lifting engagement by <b>30%</b>. Produced SEO-aware content and brand messaging frameworks for Gen Z audiences.</p>
+                    </div>
+                    <div class="xp-co">CreDeve<small>Full-time</small></div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Aug 2025 – Nov 2025</div>
+                    <div>
+                        <h3>Account Management Intern</h3>
+                        <p>Ran market research, competitor analysis and audience segmentation for local and international brands, using AI tools to sharpen targeting and tracking.</p>
+                    </div>
+                    <div class="xp-co">AD VALUE<small>Internship</small></div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Earlier</div>
+                    <div>
+                        <h3>Business Coordinator</h3>
+                        <p>Our family business, an IT distribution and solutions company, where I managed all of its operations.</p>
+                    </div>
+                    <div class="xp-co">DFD<small>Dardanelle for Distribution</small></div>
+                </div>
+
+                <div class="xp reveal">
+                    <div class="xp-date mono">Jul 2023 – Oct 2023</div>
+                    <div>
+                        <h3>Business Development Intern</h3>
+                        <p>Market research and reporting for projects in Egypt and North America.</p>
+                    </div>
+                    <div class="xp-co">Acrow Formwork<small>Internship</small></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" style="background:var(--paper);">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div>
+                        <div class="eyebrow mono">Beyond the brief</div>
+                        <h2>Leadership &amp; <em>education.</em></h2>
+                    </div>
+                </div>
+                <div class="two">
+                    <div class="panel reveal">
+                        <span class="mono" style="color:var(--accent)">Founder</span>
+                        <h3>VERSE Club</h3>
+                        <p>Founded at 19 and led as President, now serving on the Board of Directors. Grew to 10 departments and 1000+ members, built a 2,000+ strong online presence, and reached the final phase of Egypt's largest student activity competition.</p>
+                    </div>
+                    <div class="panel reveal">
+                        <span class="mono" style="color:var(--accent)">Graduate · June 2026</span>
+                        <h3>BIS, Sadat Academy for Management Sciences</h3>
+                        <p>Bachelor's in Business Information Systems. The mix of business, technology and creative work is exactly where I like to operate.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="wrap">
+                <div class="eyebrow mono reveal">Let's connect</div>
+                <a href="mailto:youssefhafez311@gmail.com" class="big-link reveal">Say hello →</a>
+                <p class="contact-lede reveal">Hiring a content creator or have a brand that needs a voice? Send me a message and let's talk.</p>
+                <div class="contact-row reveal">
+                    <a class="btn mono" href="mailto:youssefhafez311@gmail.com">youssefhafez311@gmail.com</a>
+                    <a class="btn ghost mono" href="tel:+201102222661">+20 110 222 2661</a>
+                    <a class="btn ghost mono" href="https://linktr.ee/hafez81" target="_blank" rel="noopener">Linktree ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mono">
+        <div class="wrap">
+            <span>© 2026 Youssef Hafez</span>
+            <span>Content creation &amp; marketing · Cairo, Egypt</span>
+        </div>
+    </footer>
+
+    <script>
+        // Arabic / English
+        const AR = [
+            ['#navLinks a', ['أعمالي', 'خدماتي', 'خبراتي', 'عني', 'تواصل معي']],
+            ['.status', ['<span class="dot"></span> متاح للوظائف والعمل الحر · القاهرة، مصر']],
+            ['h1 .line', ['يوسف', 'حافظ<em>.</em>']],
+            ['.hero-lede', ['صانع محتوى وكاتب إعلاني، بخبرة <b>أكثر من 3 سنوات في التسويق</b> في مجالات المطاعم والعقارات والطب ووكالات التسويق.']],
+            ['.hero-side p', ['أحوّل العلامات التجارية إلى شخصيات يتابعها الناس فعلاً، وأمزج بين الحكي وكتابة الإعلانات والإخراج الإبداعي والبيانات، ليخرج المحتوى جميلاً ومؤثراً.']],
+            ['.hero-side .btn', ['شاهد أعمالي ↓', 'قل أهلاً']],
+            ['.marquee span', Array(2).fill(['صناعة المحتوى', 'كتابة الإعلانات', 'كتابة السكريبت', 'استراتيجية العلامة', 'السوشيال ميديا', 'الإخراج الإبداعي', 'تصميم بالذكاء الاصطناعي']).flat()],
+            ['.stat > span', ['سنوات في التسويق', 'علامة تجارية', 'مجالات مختلفة', 'عضو قدتهم في VERSE']],
+            ['.sec-head .eyebrow', ['أعمال مختارة', 'ماذا أقدّم', 'الخبرات', 'خارج نطاق العمل']],
+            ['.sec-head h2', ['علامات ساعدتها <em>تلاقي صوتها.</em>', 'أفكار وكلمات وصور، <em>بعقل واحد.</em>', 'أين <em>عملت.</em>', 'القيادة <em>والتعليم.</em>']],
+            ['.card .tag', ['عقارات', 'مطاعم ومشروبات', 'مجتمع طلابي', 'وكالة', 'المزيد']],
+            ['.card h3', ['6ixty Heliopolis', 'Waffle Maker', 'نادي VERSE', 'وكالة CreDeve', 'كل ما هو آخر']],
+            ['.card p', ['«الشخصية الرئيسية» في شيراتون. استراتيجية عقارية وهوية للعلامة.', 'فن الكريب. إدارة علامة في مجال المأكولات.', 'قيادة مجتمع طلابي. أكثر من 2000 متابع بدأنا بهم من الصفر.', 'استراتيجية محتوى متكاملة رفعت التفاعل بنسبة 30%.', 'الحملات والمشاريع الجانبية على صفحة Linktree.']],
+            ['.svc h3', ['المحتوى والكتابة', 'استراتيجية السوشيال', 'الإخراج الإبداعي', 'العلامة والعمليات']],
+            ['.svc p', ['سكريبتات وكابشنز وقصص علامات مكتوبة على طريقة تصفّح الناس الحقيقية، بالعربية والإنجليزية.', 'خطط محتوى شهرية ومحاور وسلاسل، بمتابعة من Meta Insights ليكون لكل منشور سبب.', 'من الفكرة والستوري بورد حتى التنفيذ: عمل إبداعي له وجهة نظر.', 'بحث وتموضع وتنسيق يحافظ على حركة الفرق والعملاء.']],
+            ['.chips li', ['كتابة السكريبت', 'كتابة الإعلانات', 'حكي العلامة', 'لغة الجيل Z', 'تقويم المحتوى', 'إدارة الحملات', 'Meta Insights وSEO', 'متابعة الأداء', 'الإخراج الإبداعي', 'الستوري بورد', 'المونتاج', 'جماليات المحتوى القصير', 'أبحاث السوق', 'إدارة الحسابات', 'تنسيق الفرق', 'أدوات الذكاء الاصطناعي والتصميم']],
+            ['.xp-date', ['أكتوبر 2026 – الآن<span class="now">● حالياً</span>', 'ديسمبر 2025 – يوليو 2026', 'التأسيس في سن 19', 'فبراير 2024 – أغسطس 2026', 'أغسطس 2025 – نوفمبر 2025', 'سابقاً', 'يوليو 2023 – أكتوبر 2023']],
+            ['.xp h3', ['صانع محتوى إبداعي', 'صانع محتوى / كاتب إعلاني', 'مؤسس وعضو مجلس الإدارة (الرئيس السابق)', 'صانع محتوى', 'متدرب إدارة حسابات', 'منسق أعمال', 'متدرب تطوير أعمال']],
+            ['.xp p', ['مسؤول عن أفكار المحتوى والاستراتيجية وكتابة الإعلانات للوكالة وعملائها، من خطط المحتوى الشهرية حتى النص النهائي. من العملاء <b>Danone</b> و<b>بنك القاهرة</b> و<b>Montazah Group</b>.', 'تخطيط وتنفيذ حملات متكاملة لعلامات في المطاعم والعقارات والمجال الطبي، منها <b>6ixty Heliopolis</b> و<b>Waffle Maker</b> و<b>Charlys Hot Stone Steak</b> و<b>United Medical Center</b>.', 'أسست VERSE SAMS وقدته رئيساً، وأعمل الآن في مجلس إدارته. قدت 10 أقسام وأكثر من <b>1000 عضو</b>، ووصل الحضور الرقمي إلى أكثر من <b>2000 متابع</b>، وبلغنا المرحلة النهائية في أكبر مسابقة للأنشطة الطلابية في مصر.', 'قيادة استراتيجية المحتوى وتنفيذ الحملات، مع رفع التفاعل بنسبة <b>30%</b>. إنتاج محتوى يراعي تحسين محركات البحث وأطر رسائل للعلامات تخاطب الجيل Z.', 'أبحاث سوق وتحليل منافسين وتقسيم جمهور لعلامات محلية ودولية، باستخدام أدوات الذكاء الاصطناعي لتحسين الاستهداف والمتابعة.', 'أدرت جميع عمليات شركة العائلة المتخصصة في توزيع وحلول تكنولوجيا المعلومات.', 'أبحاث سوق وتقارير لمشاريع في مصر وأمريكا الشمالية.']],
+            ['.xp-co small', ['دوام كامل', 'دوام كامل', 'نشاط طلابي', 'دوام كامل', 'تدريب', 'Dardanelle for Distribution', 'تدريب']],
+            ['.panel > span', ['مؤسس', 'خريج · يونيو 2026']],
+            ['.panel h3', ['نادي VERSE', 'نظم معلومات الأعمال، أكاديمية السادات للعلوم الإدارية']],
+            ['.panel p', ['أسسته في سن 19 وقدته رئيساً، وأعمل الآن في مجلس إدارته. نما إلى 10 أقسام وأكثر من 1000 عضو، وبنى حضوراً رقمياً يتجاوز 2000 متابع، ووصل إلى المرحلة النهائية في أكبر مسابقة للأنشطة الطلابية في مصر.', 'بكالوريوس في نظم معلومات الأعمال. المزج بين الأعمال والتكنولوجيا والإبداع هو المكان الذي أحب العمل فيه.']],
+            ['#contact .eyebrow', ['لنتواصل']],
+            ['.big-link', ['قل أهلاً ←']],
+            ['.contact-lede', ['تبحث عن صانع محتوى، أو لديك علامة تحتاج إلى صوت؟ أرسل لي رسالة ولنتحدث.']],
+            ['footer span', ['© 2026 يوسف حافظ', 'صناعة المحتوى والتسويق · القاهرة، مصر']]
+        ];
+        const EN = AR.map(([sel]) => [...document.querySelectorAll(sel)].map(el => el.innerHTML));
+        const enTitle = document.title;
+        const langBtn = document.getElementById('langBtn');
+        let lang = 'en';
+        function menuLabel(open) {
+            return lang === 'ar' ? (open ? 'إغلاق' : 'القائمة') : (open ? 'Close' : 'Menu');
+        }
+        function setLang(next) {
+            lang = next;
+            const ar = lang === 'ar';
+            document.documentElement.lang = lang;
+            document.documentElement.dir = ar ? 'rtl' : 'ltr';
+            document.title = ar ? 'يوسف حافظ | صانع محتوى وكاتب إعلاني' : enTitle;
+            AR.forEach(([sel, texts], i) => document.querySelectorAll(sel).forEach((el, j) => {
+                el.innerHTML = ar ? texts[j] : EN[i][j];
+            }));
+            langBtn.textContent = ar ? 'English' : 'عربي';
+            langBtn.lang = ar ? 'en' : 'ar';
+            langBtn.setAttribute('aria-label', ar ? 'Switch to English' : 'التبديل إلى العربية');
+            menuBtn.textContent = menuLabel(navLinks.classList.contains('open'));
+        }
+        langBtn.addEventListener('click', () => {
+            setLang(lang === 'en' ? 'ar' : 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        });
+        let saved = new URLSearchParams(location.search).get('lang');
+        if (!saved) { try { saved = localStorage.getItem('lang'); } catch (e) {} }
+        if (saved === 'ar') setLang('ar');
+
+        // Mobile menu
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
+        menuBtn.addEventListener('click', () => {
+            const open = navLinks.classList.toggle('open');
+            menuBtn.setAttribute('aria-expanded', open);
+            menuBtn.textContent = menuLabel(open);
+        });
+        navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', false);
+            menuBtn.textContent = menuLabel(false);
+        }));
+
+        // Scroll reveal
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        // Count-up stats
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const counter = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (!e.isIntersecting) return;
+                counter.unobserve(e.target);
+                const el = e.target, end = +el.dataset.count;
+                if (reduce) return;
+                const t0 = performance.now(), dur = 1300;
+                (function tick(t) {
+                    const p = Math.min((t - t0) / dur, 1);
+                    el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+                    if (p < 1) requestAnimationFrame(tick);
+                })(t0);
+            });
+        }, { threshold: 0.6 });
+        document.querySelectorAll('[data-count]').forEach(el => counter.observe(el));
+
+        // Cursor (fine pointers only)
+        if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+            const c = document.getElementById('cursor');
+            let x = 0, y = 0, cx = 0, cy = 0;
+            document.addEventListener('mousemove', e => { x = e.clientX - 7; y = e.clientY - 7; });
+            (function loop() {
+                cx += (x - cx) * 0.22; cy += (y - cy) * 0.22;
+                c.style.transform = `translate(${cx}px, ${cy}px)`;
+                requestAnimationFrame(loop);
+            })();
+            document.querySelectorAll('a, button').forEach(el => {
+                el.addEventListener('mouseenter', () => c.classList.add('big'));
+                el.addEventListener('mouseleave', () => c.classList.remove('big'));
+            });
+        }
+    </script>
+</body>
+</html>
